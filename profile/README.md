@@ -1,4 +1,4 @@
-# Scalasoft — calm, flowing software teams
+# scalasoft — slow is smooth, smooth is fast
 
 Open tools and playbooks for software teams that want to deliver more value with less stress.
 Everything here is free to use. Take what helps, adapt it, tell us what happened.
