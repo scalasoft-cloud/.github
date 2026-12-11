@@ -28,5 +28,5 @@ a kanban starter kit, and a public notebook on developer psychology.
 
 ## Working with us
 
-These repos show how we think. If you want help applying them to your team, visit
-[scalasoft.cloud](https://scalasoft.cloud).
+These repos show how we think. If you want help applying them to your team, write to
+[flow@scalasoft.cloud](mailto:flow@scalasoft.cloud).
